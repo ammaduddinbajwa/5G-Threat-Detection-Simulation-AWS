@@ -1,0 +1,31 @@
+title: Rundll32 Comsvcs Minidump Invocation
+id: a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda
+status: experimental
+description: "Detects rundll32 invoking the comsvcs minidump function. LSASS credential access is a hypothesis: this event alone does not establish which process was targeted."
+author: Ammad Ud Din Bajwa
+date: 2026-12-30
+references:
+    - https://attack.mitre.org/techniques/T1003/001/
+tags:
+    - attack.credential_access
+    - attack.t1003.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith:
+            - "\\rundll32.exe"
+        CommandLine|contains|all:
+            - "comsvcs.dll"
+            - "minidump"
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - CommandLine
+    - ParentImage
+falsepositives:
+    - "Approved diagnostic memory dumps and authorised security exercises."
+level: high

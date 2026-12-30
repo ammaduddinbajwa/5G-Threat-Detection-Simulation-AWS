@@ -1,0 +1,31 @@
+title: Vssadmin Shadow Copy Deletion
+id: 0c9f76ec-8b54-5cce-9b73-d6900d00ef22
+status: experimental
+description: "Detects vssadmin shadow-copy deletion commands. This indicates recovery-impacting intent, not confirmed deletion or ransomware."
+author: Ammad Ud Din Bajwa
+date: 2026-12-30
+references:
+    - https://attack.mitre.org/techniques/T1490/
+tags:
+    - attack.impact
+    - attack.t1490
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith:
+            - "\\vssadmin.exe"
+        CommandLine|contains|all:
+            - " delete "
+            - "shadows"
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - CommandLine
+    - ParentImage
+falsepositives:
+    - "Authorised backup lifecycle operations and storage maintenance."
+level: high

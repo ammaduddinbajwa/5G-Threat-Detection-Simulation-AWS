@@ -1,0 +1,25 @@
+test_all_labelled_cases (test_lab.DetectionTests.test_all_labelled_cases) ... ok
+test_benign_matching_contexts_not_hidden (test_lab.DetectionTests.test_benign_matching_contexts_not_hidden) ... ok
+test_command_is_never_executed (test_lab.DetectionTests.test_command_is_never_executed) ... ok
+test_known_blindspot_renamed_binary (test_lab.DetectionTests.test_known_blindspot_renamed_binary) ... ok
+test_label_changes_do_not_change_detection (test_lab.DetectionTests.test_label_changes_do_not_change_detection) ... ok
+test_missing_source_does_not_match (test_lab.DetectionTests.test_missing_source_does_not_match) ... ok
+test_nonstring_command_does_not_match (test_lab.DetectionTests.test_nonstring_command_does_not_match) ... ok
+test_null_command_does_not_match (test_lab.DetectionTests.test_null_command_does_not_match) ... ok
+test_rules_parse_and_metadata (test_lab.DetectionTests.test_rules_parse_and_metadata) ... ok
+test_summary_is_honest (test_lab.DetectionTests.test_summary_is_honest) ... ok
+test_unsupported_node_fails_loudly (test_lab.DetectionTests.test_unsupported_node_fails_loudly) ... ok
+test_wrong_logsource_does_not_match (test_lab.DetectionTests.test_wrong_logsource_does_not_match) ... ok
+test_asset_case_insensitive_and_priority (test_lab.EnrichmentTests.test_asset_case_insensitive_and_priority) ... ok
+test_bad_alert (test_lab.EnrichmentTests.test_bad_alert) ... ok
+test_cli_end_to_end (test_lab.EnrichmentTests.test_cli_end_to_end) ... ok
+test_cli_malformed_json_exit_code (test_lab.EnrichmentTests.test_cli_malformed_json_exit_code) ... ok
+test_input_unchanged (test_lab.EnrichmentTests.test_input_unchanged) ... ok
+test_ip_scope (test_lab.EnrichmentTests.test_ip_scope) ... ok
+test_unknown_asset_is_not_invented (test_lab.EnrichmentTests.test_unknown_asset_is_not_invented) ... ok
+test_watchlist_not_reputation (test_lab.EnrichmentTests.test_watchlist_not_reputation) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.218s
+
+OK

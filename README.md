@@ -94,3 +94,6 @@ See [final.pdf](final.pdf) for the original methodology, screenshots, and report
 
 **Ammad Ud Din Bajwa** — MSc Cybersecurity, National College of Ireland · SOC Analyst | Incident Response | Cybersecurity Operations
 [LinkedIn](https://www.linkedin.com/in/ammaduddinbajwa) · [GitHub](https://github.com/ammaduddinbajwa) · ammaduddinbajwa702@gmail.com
+## SC-200 practical detection lab
+
+A separate [SC-200-aligned practical study lab](sc200-detection-lab/README.md) contains five original ATT&CK-mapped Sigma detections, synthetic positive/negative and benign-matching test cases, false-positive investigation notes, and an offline Python alert-enrichment script. The lab records local test evidence; it does not claim live Sentinel/Defender deployment, a certification award, or that this new work formed part of the original 5G thesis.

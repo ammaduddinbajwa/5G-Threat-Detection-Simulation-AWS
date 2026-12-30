@@ -1,0 +1,12 @@
+{
+  "LAB-SRV01": {
+    "owner": "Synthetic Infrastructure Team",
+    "criticality": "high",
+    "role": "lab server"
+  },
+  "LAB-WS01": {
+    "owner": "Synthetic Endpoint Team",
+    "criticality": "medium",
+    "role": "lab workstation"
+  }
+}

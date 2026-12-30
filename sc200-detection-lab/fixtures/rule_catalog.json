@@ -1,0 +1,73 @@
+{
+  "powershell_encoded": {
+    "key": "powershell_encoded",
+    "title": "PowerShell Encoded Command Switch",
+    "tech": "T1059.001",
+    "tactic": "execution",
+    "level": "medium",
+    "description": "Detects selected encoded-command switches in PowerShell process creation. Encoding alone is not proof of malicious activity.",
+    "fp": [
+      "Software deployment and endpoint management scripts using encoded commands.",
+      "Approved administration and lab exercises."
+    ],
+    "blind": "Does not cover every accepted switch abbreviation, tabs, obfuscated switches, renamed binaries or script-only execution.",
+    "id": "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b",
+    "reference": "https://attack.mitre.org/techniques/T1059/001/"
+  },
+  "certutil_download": {
+    "key": "certutil_download",
+    "title": "Certutil URL Cache Download",
+    "tech": "T1105",
+    "tactic": "command_and_control",
+    "level": "medium",
+    "description": "Detects certutil URL cache operations with an HTTP-like string. Investigate the destination and file provenance; a process event does not prove a successful download.",
+    "fp": [
+      "Certificate troubleshooting or approved retrieval of public certificate material."
+    ],
+    "blind": "Does not cover other transfer utilities, renamed binaries, every certutil option or successful-transfer confirmation.",
+    "id": "48faf20e-3ff2-5669-98f3-20c78577a673",
+    "reference": "https://attack.mitre.org/techniques/T1105/"
+  },
+  "scheduled_task_create": {
+    "key": "scheduled_task_create",
+    "title": "Scheduled Task Creation With Explicit Action",
+    "tech": "T1053.005",
+    "tactic": "persistence",
+    "level": "low",
+    "description": "Detects schtasks creation with an explicit task action. This broad hunting rule intentionally includes routine task creation.",
+    "fp": [
+      "Enterprise software installations, scheduled maintenance and backup jobs."
+    ],
+    "blind": "Does not cover Task Scheduler COM/API or PowerShell task registration, imported XML tasks lacking /tr, or prove persistence intent.",
+    "id": "525df616-4c22-5f18-b8fb-d2d4172e10b0",
+    "reference": "https://attack.mitre.org/techniques/T1053/005/"
+  },
+  "shadow_copy_delete": {
+    "key": "shadow_copy_delete",
+    "title": "Vssadmin Shadow Copy Deletion",
+    "tech": "T1490",
+    "tactic": "impact",
+    "level": "high",
+    "description": "Detects vssadmin shadow-copy deletion commands. This indicates recovery-impacting intent, not confirmed deletion or ransomware.",
+    "fp": [
+      "Authorised backup lifecycle operations and storage maintenance."
+    ],
+    "blind": "Does not cover WMI, PowerShell, diskshadow, backup-catalog deletion or command success.",
+    "id": "0c9f76ec-8b54-5cce-9b73-d6900d00ef22",
+    "reference": "https://attack.mitre.org/techniques/T1490/"
+  },
+  "comsvcs_minidump": {
+    "key": "comsvcs_minidump",
+    "title": "Rundll32 Comsvcs Minidump Invocation",
+    "tech": "T1003.001",
+    "tactic": "credential_access",
+    "level": "high",
+    "description": "Detects rundll32 invoking the comsvcs minidump function. LSASS credential access is a hypothesis: this event alone does not establish which process was targeted.",
+    "fp": [
+      "Approved diagnostic memory dumps and authorised security exercises."
+    ],
+    "blind": "Does not confirm LSASS targeting, successful memory access, ordinal invocation or alternative dumping tools.",
+    "id": "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda",
+    "reference": "https://attack.mitre.org/techniques/T1003/001/"
+  }
+}

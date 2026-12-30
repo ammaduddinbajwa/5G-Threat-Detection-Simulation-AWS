@@ -1,0 +1,284 @@
+{
+  "validation_scope": "pySigma parse + offline AST evaluation on synthetic cases; not live SIEM validation",
+  "rule_count": 5,
+  "fixture_cases": 30,
+  "rule_event_comparisons": 150,
+  "case_expectations_passed": 30,
+  "case_expectations_failed": 0,
+  "matched_alerts": 15,
+  "benign_matching_cases": 5,
+  "python": "3.12.4",
+  "pysigma": "2.5.0",
+  "results": [
+    {
+      "case_id": "powershell_encoded-1",
+      "scenario_kind": "positive",
+      "expected": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "actual": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "powershell_encoded-2",
+      "scenario_kind": "mixed_case",
+      "expected": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "actual": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "powershell_encoded-3",
+      "scenario_kind": "negative_benign",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "powershell_encoded-4",
+      "scenario_kind": "negative_wrong_image",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "powershell_encoded-5",
+      "scenario_kind": "negative_missing_field",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "powershell_encoded-6",
+      "scenario_kind": "benign_matching_context",
+      "expected": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "actual": [
+        "5d33a4e2-d5c1-5411-b6d3-a834c480fc4b"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-1",
+      "scenario_kind": "positive",
+      "expected": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "actual": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-2",
+      "scenario_kind": "mixed_case",
+      "expected": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "actual": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-3",
+      "scenario_kind": "negative_benign",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-4",
+      "scenario_kind": "negative_wrong_image",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-5",
+      "scenario_kind": "negative_missing_field",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "certutil_download-6",
+      "scenario_kind": "benign_matching_context",
+      "expected": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "actual": [
+        "48faf20e-3ff2-5669-98f3-20c78577a673"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-1",
+      "scenario_kind": "positive",
+      "expected": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "actual": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-2",
+      "scenario_kind": "mixed_case",
+      "expected": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "actual": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-3",
+      "scenario_kind": "negative_benign",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-4",
+      "scenario_kind": "negative_wrong_image",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-5",
+      "scenario_kind": "negative_missing_field",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "scheduled_task_create-6",
+      "scenario_kind": "benign_matching_context",
+      "expected": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "actual": [
+        "525df616-4c22-5f18-b8fb-d2d4172e10b0"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-1",
+      "scenario_kind": "positive",
+      "expected": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "actual": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-2",
+      "scenario_kind": "mixed_case",
+      "expected": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "actual": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-3",
+      "scenario_kind": "negative_benign",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-4",
+      "scenario_kind": "negative_wrong_image",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-5",
+      "scenario_kind": "negative_missing_field",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "shadow_copy_delete-6",
+      "scenario_kind": "benign_matching_context",
+      "expected": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "actual": [
+        "0c9f76ec-8b54-5cce-9b73-d6900d00ef22"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-1",
+      "scenario_kind": "positive",
+      "expected": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "actual": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-2",
+      "scenario_kind": "mixed_case",
+      "expected": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "actual": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-3",
+      "scenario_kind": "negative_benign",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-4",
+      "scenario_kind": "negative_wrong_image",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-5",
+      "scenario_kind": "negative_missing_field",
+      "expected": [],
+      "actual": [],
+      "passed": true
+    },
+    {
+      "case_id": "comsvcs_minidump-6",
+      "scenario_kind": "benign_matching_context",
+      "expected": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "actual": [
+        "a3c003f7-dbc5-5d93-b3e3-3dc95bdfecda"
+      ],
+      "passed": true
+    }
+  ]
+}

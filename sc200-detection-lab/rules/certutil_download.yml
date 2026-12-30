@@ -1,0 +1,31 @@
+title: Certutil URL Cache Download
+id: 48faf20e-3ff2-5669-98f3-20c78577a673
+status: experimental
+description: "Detects certutil URL cache operations with an HTTP-like string. Investigate the destination and file provenance; a process event does not prove a successful download."
+author: Ammad Ud Din Bajwa
+date: 2026-12-30
+references:
+    - https://attack.mitre.org/techniques/T1105/
+tags:
+    - attack.command_and_control
+    - attack.t1105
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith:
+            - "\\certutil.exe"
+        CommandLine|contains|all:
+            - " -urlcache "
+            - "http"
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - CommandLine
+    - ParentImage
+falsepositives:
+    - "Certificate troubleshooting or approved retrieval of public certificate material."
+level: medium

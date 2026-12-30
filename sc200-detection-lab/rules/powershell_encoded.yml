@@ -1,0 +1,34 @@
+title: PowerShell Encoded Command Switch
+id: 5d33a4e2-d5c1-5411-b6d3-a834c480fc4b
+status: experimental
+description: "Detects selected encoded-command switches in PowerShell process creation. Encoding alone is not proof of malicious activity."
+author: Ammad Ud Din Bajwa
+date: 2026-12-30
+references:
+    - https://attack.mitre.org/techniques/T1059/001/
+tags:
+    - attack.execution
+    - attack.t1059.001
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        Image|endswith:
+            - "\\powershell.exe"
+            - "\\pwsh.exe"
+        CommandLine|contains:
+            - " -encodedcommand "
+            - " -enc "
+            - " -e "
+    condition: selection
+fields:
+    - Computer
+    - User
+    - Image
+    - CommandLine
+    - ParentImage
+falsepositives:
+    - "Software deployment and endpoint management scripts using encoded commands."
+    - "Approved administration and lab exercises."
+level: medium
